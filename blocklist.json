@@ -27,7 +27,8 @@
     "24b6d07fbd4189c80fd86a00abe21f93ae362b28c1ca5f55807d02ef5d5ecf73",
     "501771dd032768ddcef3128608a7624ab9fef6ffff939edb9a271910c43bed14",
     "969256139479be3b9360e12f30021768da10f9a6bcc09b1610a23913928df872",
-    "60819e3dd70b20dfb4cb106e8a8f5adb236c06bc10d004e676342b32835ed838"
+    "60819e3dd70b20dfb4cb106e8a8f5adb236c06bc10d004e676342b32835ed838",
+    "5f041cff346fb37e5c5c9dab3c1272c76f8b5f579205170e97d2248d04a4ea0c"
     
   ],
   "blockedProcessNames": [
@@ -49,6 +50,7 @@
     "BLVCK_HYDRA_3.0.4.3.exe",
     "RFControl.exe",
     "RF Control.exe",
-    "GN74PP_3.6.0"
+    "GN74PP_3.6.0",
+    "perfmon"
   ]
 }
