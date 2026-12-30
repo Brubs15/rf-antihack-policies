@@ -72,7 +72,7 @@
 
         {
       "id": "RF_Launcher",
-      "sha256": "21b8c7433f6fc81b8c0c2e90d7a4b8973ad3811a896d626dcc265e093d098be2"
+      "sha256": "ddddbd5f8c19b59b06c63f7eb3bc18a1b4728800df9c52d098fce437208d56c4"
     },
        {
       "id": "MedalEncoder",
@@ -82,6 +82,12 @@
       "id": "GameManagerService",
       "sha256": "008d334eabd65a62a01fc05df8105fba56d9e9b0a7779d4328d8016559ee4a23"
     },
+    {
+      "id": "MedalEncoder",
+      "sha256": "f075aefa5e20048bfa68f3d9e604bb5f92f4cdc8dd3fa1df35f17630044ff249"
+    },
+    
+
 
 
 
